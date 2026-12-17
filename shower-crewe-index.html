@@ -1,0 +1,484 @@
+<!doctype html>
+<html lang="en-NZ">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>The Shower Crewe — Shower Installation Specialists, Auckland</title>
+<meta name="description" content="Shower doors, screens and liners installed properly across Auckland, from Bombay to Waiwera. Repairs and leak fixing. Call Les on 0275 685 905.">
+<style>
+:root{
+  --ink:#06222b; --ink2:#0a3442; --aqua:#19b8c9; --aqua2:#7fe3ec; --foam:#eef8f7;
+  --paper:#f7f5ef; --line:rgba(6,34,43,.16); --mut:#4c6870; --chrome:#c8dde0;
+  --serif:Georgia,'Times New Roman',serif;
+  --sans:'Helvetica Neue',Helvetica,Arial,system-ui,sans-serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:var(--sans);background:var(--paper);color:var(--ink);-webkit-font-smoothing:antialiased;overflow-x:hidden}
+::selection{background:var(--aqua);color:#fff}
+a{color:inherit}
+.wrap{max-width:1440px;margin:0 auto;padding:0 clamp(20px,4.5vw,72px)}
+.eyebrow{font-size:11px;letter-spacing:.34em;text-transform:uppercase;font-weight:700}
+.eyebrow i{display:inline-block;width:34px;height:1px;background:currentColor;vertical-align:middle;margin-right:14px}
+
+/* ---------- NAV ---------- */
+nav{position:fixed;inset:0 0 auto;z-index:60;transition:background .35s,color .35s,box-shadow .35s;color:#fff}
+nav.scrolled{background:rgba(247,245,239,.94);color:var(--ink);box-shadow:0 1px 0 var(--line);backdrop-filter:blur(14px)}
+.nav-in{display:flex;align-items:center;justify-content:space-between;gap:24px;height:76px}
+.logo{display:flex;align-items:center;gap:13px;text-decoration:none;line-height:.95}
+.logo-mark{width:40px;height:40px;flex:none}
+.logo b{font-size:17px;letter-spacing:.14em;text-transform:uppercase;display:block}
+.logo span{font-size:9.5px;letter-spacing:.32em;text-transform:uppercase;opacity:.72}
+.nav-links{display:flex;gap:36px;font-size:12px;letter-spacing:.22em;text-transform:uppercase;font-weight:600}
+.nav-links a{text-decoration:none;opacity:.85;position:relative;padding:6px 0}
+.nav-links a::after{content:"";position:absolute;left:0;bottom:0;height:2px;width:0;background:var(--aqua);transition:width .3s}
+.nav-links a:hover::after{width:100%}
+.call-btn{display:inline-flex;align-items:center;gap:10px;background:var(--aqua);color:#03262e;text-decoration:none;font-weight:800;font-size:13px;letter-spacing:.08em;padding:13px 22px;border-radius:999px;transition:transform .25s,background .25s;white-space:nowrap}
+.call-btn:hover{background:var(--aqua2);transform:translateY(-2px)}
+@media(max-width:900px){.nav-links{display:none}}
+
+/* ---------- HERO ---------- */
+.hero{position:relative;background:radial-gradient(1100px 640px at 82% -10%,#14657a 0%,transparent 55%),radial-gradient(800px 600px at -10% 110%,#0d4a5c 0%,transparent 55%),linear-gradient(160deg,#082c38,#051b23 70%);color:#fff;overflow:hidden}
+.hero::before{content:"";position:absolute;inset:0;background:
+  repeating-linear-gradient(90deg,rgba(255,255,255,.045) 0 1px,transparent 1px 92px),
+  repeating-linear-gradient(0deg,rgba(255,255,255,.045) 0 1px,transparent 1px 92px);pointer-events:none}
+.hero-grid{position:relative;display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(28px,4vw,70px);padding:158px 0 0;align-items:end}
+.hero .eyebrow{color:var(--aqua2)}
+h1{font-size:clamp(64px,10.2vw,158px);line-height:.88;letter-spacing:-.025em;font-weight:900;text-transform:uppercase;margin:26px 0 8px}
+h1 .thin{display:block;font-family:var(--serif);font-style:italic;font-weight:400;text-transform:none;letter-spacing:-.01em;font-size:.62em;color:var(--aqua2)}
+h1 .outline{color:transparent;-webkit-text-stroke:2px #fff}
+.hero-lede{max-width:560px;font-size:clamp(16px,1.5vw,19px);line-height:1.65;color:#cfe6e8;margin:26px 0 34px}
+.hero-lede strong{color:#fff}
+.hero-ctas{display:flex;flex-wrap:wrap;gap:14px;align-items:center}
+.btn{display:inline-flex;align-items:center;gap:12px;text-decoration:none;font-weight:800;letter-spacing:.06em;font-size:14px;padding:17px 30px;border-radius:999px;transition:transform .25s,background .25s,color .25s}
+.btn-solid{background:#fff;color:var(--ink)}
+.btn-solid:hover{background:var(--aqua2);transform:translateY(-2px)}
+.btn-ghost{border:1px solid rgba(255,255,255,.45);color:#fff}
+.btn-ghost:hover{border-color:#fff;transform:translateY(-2px)}
+.hero-meta{display:flex;gap:0;margin-top:52px;border-top:1px solid rgba(255,255,255,.22)}
+.hero-meta div{flex:1;padding:20px 22px 26px 0}
+.hero-meta div+div{border-left:1px solid rgba(255,255,255,.22);padding-left:22px}
+.hero-meta b{display:block;font-size:clamp(24px,2.6vw,36px);letter-spacing:-.02em}
+.hero-meta span{font-size:11px;letter-spacing:.24em;text-transform:uppercase;color:#9fc6cb}
+.hero-art{position:relative;align-self:stretch;min-height:560px}
+.hero-art svg{position:absolute;inset:auto 0 0;width:100%;height:100%}
+.drop{animation:fall 2.6s linear infinite}
+@keyframes fall{0%{transform:translateY(0);opacity:0}18%{opacity:.9}100%{transform:translateY(190px);opacity:0}}
+@media(max-width:980px){.hero-grid{grid-template-columns:1fr;padding-top:126px}.hero-art{min-height:380px}}
+@media(max-width:560px){.hero-meta{flex-wrap:wrap}.hero-meta div{flex:1 1 40%}.hero-meta div+div{border-left:0;padding-left:0}}
+
+/* ---------- BRANDS ---------- */
+.brands{background:var(--ink);color:#fff;border-top:1px solid rgba(255,255,255,.14);overflow:hidden;padding:26px 0}
+.brands-track{display:flex;gap:64px;width:max-content;animation:slide 30s linear infinite;align-items:baseline}
+.brands:hover .brands-track{animation-play-state:paused}
+.brands-track span{font-size:clamp(20px,2.4vw,30px);font-weight:800;letter-spacing:.14em;text-transform:uppercase;white-space:nowrap;color:#dceef0}
+.brands-track em{font-family:var(--serif);font-style:italic;text-transform:none;letter-spacing:0;color:var(--aqua);font-size:clamp(17px,2vw,24px)}
+@keyframes slide{to{transform:translateX(-50%)}}
+
+/* ---------- SECTIONS ---------- */
+section{padding:clamp(80px,10vw,140px) 0}
+.sec-head{display:grid;grid-template-columns:1fr auto;gap:30px;align-items:end;margin-bottom:clamp(44px,6vw,76px)}
+.sec-head .eyebrow{color:#0b7d8f}
+h2{font-size:clamp(40px,5.6vw,80px);line-height:.98;letter-spacing:-.025em;font-weight:900;text-transform:uppercase;margin-top:20px}
+h2 em{font-family:var(--serif);font-style:italic;font-weight:400;text-transform:none;color:#0b7d8f;letter-spacing:-.01em}
+.sec-note{max-width:340px;color:var(--mut);line-height:1.65;font-size:15.5px}
+@media(max-width:800px){.sec-head{grid-template-columns:1fr}}
+
+/* statement */
+.statement{padding-bottom:0}
+.statement p{font-size:clamp(27px,3.7vw,52px);line-height:1.22;letter-spacing:-.02em;font-weight:700;max-width:1120px}
+.statement p em{font-family:var(--serif);font-style:italic;font-weight:400;color:#0b7d8f}
+.statement .sig{margin-top:34px;display:flex;gap:16px;align-items:center;color:var(--mut);font-size:13px;letter-spacing:.2em;text-transform:uppercase;font-weight:700}
+.statement .sig::before{content:"";width:52px;height:1px;background:var(--ink)}
+
+/* services */
+.svc{border-top:1px solid var(--line)}
+.svc-row{display:grid;grid-template-columns:110px 1fr 1.1fr 60px;gap:clamp(16px,3vw,44px);align-items:center;padding:clamp(28px,3.6vw,46px) 10px;border-bottom:1px solid var(--line);text-decoration:none;position:relative;transition:background .35s,color .35s,padding .35s}
+.svc-row::before{content:"";position:absolute;inset:0;background:var(--ink);transform:scaleY(0);transform-origin:bottom;transition:transform .4s cubic-bezier(.65,0,.35,1);z-index:0}
+.svc-row>*{position:relative;z-index:1}
+.svc-row:hover{color:#fff;padding-left:26px}
+.svc-row:hover::before{transform:scaleY(1)}
+.svc-num{font-family:var(--serif);font-style:italic;font-size:clamp(28px,3vw,42px);color:#0b7d8f;transition:color .3s}
+.svc-row:hover .svc-num{color:var(--aqua2)}
+.svc-row h3{font-size:clamp(25px,3.2vw,44px);line-height:1.02;letter-spacing:-.02em;text-transform:uppercase;font-weight:900}
+.svc-row p{color:var(--mut);line-height:1.65;font-size:15.5px;max-width:520px;transition:color .3s}
+.svc-row:hover p{color:#bcd9dc}
+.svc-arrow{width:52px;height:52px;border:1px solid var(--line);border-radius:50%;display:grid;place-items:center;font-size:20px;transition:background .3s,transform .3s,border-color .3s;justify-self:end}
+.svc-row:hover .svc-arrow{background:var(--aqua);border-color:var(--aqua);color:#03262e;transform:rotate(-38deg)}
+@media(max-width:860px){.svc-row{grid-template-columns:56px 1fr 44px}.svc-row p{grid-column:2/3}.svc-arrow{grid-row:1;width:44px;height:44px}}
+
+/* proof */
+.proof{background:var(--foam)}
+.proof-grid{display:grid;grid-template-columns:1fr 1fr;gap:clamp(36px,5vw,84px);align-items:center}
+.proof-art{position:relative;aspect-ratio:4/4.6;background:linear-gradient(165deg,#0d4356,#06222b);overflow:hidden}
+.proof-art svg{position:absolute;inset:0;width:100%;height:100%}
+.proof-badge{position:absolute;left:0;bottom:0;background:var(--aqua);color:#03262e;padding:22px 28px;max-width:78%}
+.proof-badge b{display:block;font-size:clamp(22px,2.4vw,30px);letter-spacing:-.01em;line-height:1.1}
+.proof-badge span{font-size:11px;letter-spacing:.26em;text-transform:uppercase;font-weight:800}
+.proof-list{list-style:none;margin-top:8px}
+.proof-list li{display:grid;grid-template-columns:64px 1fr;gap:20px;padding:26px 0;border-top:1px solid var(--line)}
+.proof-list li:last-child{border-bottom:1px solid var(--line)}
+.proof-list .n{font-family:var(--serif);font-style:italic;font-size:24px;color:#0b7d8f}
+.proof-list h3{font-size:20px;letter-spacing:-.01em;margin-bottom:7px}
+.proof-list p{color:var(--mut);line-height:1.65;font-size:15.5px;max-width:520px}
+@media(max-width:900px){.proof-grid{grid-template-columns:1fr}.proof-art{aspect-ratio:4/3.4}}
+
+/* process */
+.process{background:var(--ink);color:#fff;position:relative;overflow:hidden}
+.process::before{content:"PROCESS";position:absolute;top:26px;right:-10px;font-size:clamp(90px,15vw,220px);font-weight:900;letter-spacing:-.02em;color:transparent;-webkit-text-stroke:1px rgba(255,255,255,.13);line-height:1;pointer-events:none}
+.process .eyebrow{color:var(--aqua2)}
+.process h2 em{color:var(--aqua2)}
+.steps{display:grid;grid-template-columns:repeat(4,1fr);border-top:1px solid rgba(255,255,255,.22)}
+.step{padding:38px 30px 10px 0;position:relative}
+.step+.step{border-left:1px solid rgba(255,255,255,.22);padding-left:30px}
+.step .n{font-size:clamp(54px,6vw,88px);font-weight:900;letter-spacing:-.03em;color:transparent;-webkit-text-stroke:1.6px var(--aqua);line-height:1}
+.step h3{font-size:21px;text-transform:uppercase;letter-spacing:.06em;margin:24px 0 12px}
+.step p{color:#a9c9cd;line-height:1.68;font-size:15px}
+.step::after{content:"";position:absolute;top:-5px;left:0;width:9px;height:9px;border-radius:50%;background:var(--aqua)}
+.step+.step::after{left:30px}
+@media(max-width:900px){.steps{grid-template-columns:1fr 1fr}.step:nth-child(3){border-left:0;padding-left:0}.step:nth-child(3)::after{left:0}}
+@media(max-width:540px){.steps{grid-template-columns:1fr}.step+.step{border-left:0;padding-left:0}.step+.step::after{left:0}}
+
+/* audiences */
+.aud-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--line);border:1px solid var(--line)}
+.aud{background:var(--paper);padding:clamp(30px,3.4vw,48px);transition:background .35s;position:relative;overflow:hidden}
+.aud:hover{background:#fff}
+.aud .tag{font-size:11px;letter-spacing:.3em;text-transform:uppercase;font-weight:800;color:#0b7d8f}
+.aud h3{font-size:clamp(26px,2.8vw,38px);line-height:1.04;letter-spacing:-.02em;text-transform:uppercase;font-weight:900;margin:18px 0 16px}
+.aud p{color:var(--mut);line-height:1.68;font-size:15.5px}
+.aud ul{list-style:none;margin-top:24px;border-top:1px solid var(--line)}
+.aud li{padding:13px 0;border-bottom:1px solid var(--line);font-size:14.5px;font-weight:600;display:flex;justify-content:space-between;gap:12px}
+.aud li::after{content:"↗";color:#0b7d8f}
+@media(max-width:900px){.aud-grid{grid-template-columns:1fr}}
+
+/* leak warning */
+.leak{background:linear-gradient(150deg,#0b3d4d,#051b23);color:#fff}
+.leak-grid{display:grid;grid-template-columns:1.2fr .8fr;gap:clamp(36px,5vw,90px);align-items:center}
+.leak .eyebrow{color:var(--aqua2)}
+.leak h2{color:#fff}.leak h2 em{color:var(--aqua2)}
+.leak p{color:#bcd9dc;line-height:1.72;font-size:16.5px;max-width:600px;margin-top:26px}
+.leak p strong{color:#fff}
+.tips{border:1px solid rgba(255,255,255,.25);padding:clamp(26px,3vw,40px)}
+.tips h3{font-size:12px;letter-spacing:.3em;text-transform:uppercase;color:var(--aqua2);margin-bottom:20px}
+.tips li{list-style:none;display:grid;grid-template-columns:34px 1fr;gap:14px;padding:15px 0;border-top:1px solid rgba(255,255,255,.16);line-height:1.6;font-size:15px;color:#dceef0}
+.tips li b{font-family:var(--serif);font-style:italic;color:var(--aqua2);font-weight:400;font-size:18px}
+@media(max-width:900px){.leak-grid{grid-template-columns:1fr}}
+
+/* area */
+.area{padding-bottom:0;text-align:left}
+.area-line{display:flex;align-items:center;gap:clamp(14px,2.5vw,34px);margin-top:54px}
+.area-line .place{font-size:clamp(30px,5vw,68px);font-weight:900;text-transform:uppercase;letter-spacing:-.02em;white-space:nowrap}
+.area-line .place em{font-family:var(--serif);font-style:italic;font-weight:400;text-transform:none;color:#0b7d8f}
+.area-line .track{flex:1;height:2px;background:repeating-linear-gradient(90deg,var(--ink) 0 10px,transparent 10px 20px);position:relative}
+.area-line .track::after{content:"";position:absolute;right:0;top:50%;width:13px;height:13px;border-radius:50%;background:var(--aqua);transform:translateY(-50%)}
+.area p{color:var(--mut);line-height:1.7;max-width:640px;margin-top:28px;font-size:16px}
+@media(max-width:640px){.area-line{flex-direction:column;align-items:flex-start}.area-line .track{width:100%;flex:none}}
+
+/* contact */
+.contact{background:var(--foam)}
+.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:clamp(40px,6vw,100px)}
+.contact-big{font-size:clamp(38px,4.6vw,66px);line-height:1.02;letter-spacing:-.025em;font-weight:900;text-transform:uppercase}
+.contact-big em{font-family:var(--serif);font-style:italic;font-weight:400;text-transform:none;color:#0b7d8f}
+.contact-rows{margin-top:44px;border-top:1px solid var(--line)}
+.contact-rows a{display:flex;justify-content:space-between;align-items:baseline;gap:20px;padding:22px 4px;border-bottom:1px solid var(--line);text-decoration:none;transition:padding .3s,background .3s}
+.contact-rows a:hover{padding-left:16px;background:#fff}
+.contact-rows small{font-size:11px;letter-spacing:.28em;text-transform:uppercase;color:var(--mut);font-weight:800}
+.contact-rows b{font-size:clamp(19px,2.2vw,27px);letter-spacing:-.01em;text-align:right}
+form{background:#fff;border:1px solid var(--line);padding:clamp(28px,3.4vw,46px);box-shadow:18px 18px 0 rgba(6,34,43,.08)}
+form h3{font-size:24px;letter-spacing:-.01em;margin-bottom:6px}
+form>p{color:var(--mut);font-size:14.5px;line-height:1.6;margin-bottom:26px}
+.field{margin-bottom:18px}
+label{display:block;font-size:11px;letter-spacing:.26em;text-transform:uppercase;font-weight:800;margin-bottom:9px}
+input,select,textarea{width:100%;font:inherit;font-size:16px;padding:14px 16px;border:1px solid #b9cdd0;background:var(--paper);color:var(--ink);border-radius:0;appearance:none}
+input:focus,select:focus,textarea:focus{outline:2px solid var(--aqua);outline-offset:1px;border-color:transparent}
+.f2{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.submit{width:100%;background:var(--ink);color:#fff;border:0;font:inherit;font-weight:800;letter-spacing:.08em;font-size:15px;padding:19px;cursor:pointer;transition:background .3s,transform .3s}
+.submit:hover{background:#0b7d8f;transform:translateY(-2px)}
+.form-note{font-size:13px;color:var(--mut);margin-top:14px;line-height:1.55;text-align:center}
+@media(max-width:900px){.contact-grid{grid-template-columns:1fr}}
+@media(max-width:520px){.f2{grid-template-columns:1fr}.contact-rows a{flex-direction:column;gap:6px}.contact-rows b{text-align:left}}
+
+/* footer */
+footer{background:var(--ink);color:#fff;padding:70px 0 0;overflow:hidden}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:44px;padding-bottom:56px}
+.foot-grid p{color:#9fc6cb;line-height:1.7;font-size:15px;max-width:380px;margin-top:18px}
+.foot-grid h4{font-size:11px;letter-spacing:.3em;text-transform:uppercase;color:var(--aqua2);margin-bottom:20px}
+.foot-grid ul{list-style:none}
+.foot-grid li{margin-bottom:12px}
+.foot-grid a{color:#dceef0;text-decoration:none;font-size:15.5px}
+.foot-grid a:hover{color:var(--aqua2)}
+.foot-word{font-size:clamp(56px,11.4vw,172px);font-weight:900;letter-spacing:-.02em;line-height:.85;text-transform:uppercase;color:transparent;-webkit-text-stroke:1.5px rgba(255,255,255,.32);white-space:nowrap;transform:translateY(18%)}
+.foot-base{border-top:1px solid rgba(255,255,255,.18);padding:22px 0;display:flex;justify-content:space-between;gap:18px;flex-wrap:wrap;font-size:13px;color:#8fb4b9;position:relative;background:var(--ink)}
+@media(max-width:800px){.foot-grid{grid-template-columns:1fr}}
+
+/* reveal */
+.rv{opacity:0;transform:translateY(34px);transition:opacity .8s ease,transform .8s cubic-bezier(.22,1,.36,1)}
+.rv.in{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}html{scroll-behavior:auto}}
+:focus-visible{outline:3px solid var(--aqua);outline-offset:3px}
+</style>
+</head>
+<body>
+
+<nav id="nav" aria-label="Main">
+  <div class="wrap nav-in">
+    <a class="logo" href="#top" aria-label="The Shower Crewe — home">
+      <svg class="logo-mark" viewBox="0 0 48 48" aria-hidden="true"><rect x="4" y="4" width="40" height="40" fill="none" stroke="currentColor" stroke-width="3"/><path d="M4 24h40M24 4v40" stroke="#19b8c9" stroke-width="3"/><circle cx="24" cy="24" r="4" fill="#19b8c9"/></svg>
+      <span><b>Shower Crewe</b><span>Installations · Auckland</span></span>
+    </a>
+    <div class="nav-links">
+      <a href="#services">Services</a><a href="#proof">Why us</a><a href="#process">Process</a><a href="#who">Who we help</a><a href="#contact">Contact</a>
+    </div>
+    <a class="call-btn" href="tel:+64275685905">Call Les · 0275 685 905</a>
+  </div>
+</nav>
+
+<header class="hero" id="top">
+  <div class="wrap hero-grid">
+    <div>
+      <p class="eyebrow"><i></i>Shower installation specialists — Browns Bay, North Shore</p>
+      <h1><span class="thin">The</span>Shower<br><span class="outline">Crewe</span></h1>
+      <p class="hero-lede">Shower doors, screens and liners — <strong>installed properly, sealed properly, finished properly.</strong> Over 15 years fitting Auckland bathrooms for homeowners, builders and plumbers who expect a more than professional job.</p>
+      <div class="hero-ctas">
+        <a class="btn btn-solid" href="#contact">Get a price by phone →</a>
+        <a class="btn btn-ghost" href="#services">See what we install</a>
+      </div>
+      <div class="hero-meta">
+        <div><b>15+ yrs</b><span>Installing showers</span></div>
+        <div><b>6+</b><span>Major brands fitted</span></div>
+        <div><b>Bombay →</b><span>To Waiwera, Auckland-wide</span></div>
+      </div>
+    </div>
+    <div class="hero-art" aria-hidden="true">
+      <svg viewBox="0 0 560 640" preserveAspectRatio="xMidYMax meet">
+        <defs>
+          <linearGradient id="glass" x1="0" y1="0" x2="1" y2="1">
+            <stop offset="0" stop-color="#bdeef3" stop-opacity=".34"/><stop offset=".5" stop-color="#7fe3ec" stop-opacity=".10"/><stop offset="1" stop-color="#ffffff" stop-opacity=".22"/>
+          </linearGradient>
+          <linearGradient id="wall" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0" stop-color="#155a6e"/><stop offset="1" stop-color="#0a3442"/>
+          </linearGradient>
+        </defs>
+        <rect x="70" y="30" width="420" height="610" fill="url(#wall)"/>
+        <g stroke="rgba(255,255,255,.14)" stroke-width="1">
+          <path d="M70 132h420M70 234h420M70 336h420M70 438h420M70 540h420"/>
+          <path d="M175 30v610M280 30v610M385 30v610"/>
+        </g>
+        <rect x="70" y="30" width="420" height="610" fill="none" stroke="#d7ecee" stroke-width="5"/>
+        <rect x="92" y="52" width="180" height="566" fill="url(#glass)" stroke="#eaf7f8" stroke-width="3"/>
+        <rect x="288" y="52" width="180" height="566" fill="url(#glass)" stroke="#eaf7f8" stroke-width="3"/>
+        <path d="M120 618 L250 52 M330 618 L450 90" stroke="rgba(255,255,255,.35)" stroke-width="14"/>
+        <rect x="262" y="300" width="10" height="120" rx="5" fill="#eaf7f8"/>
+        <rect x="292" y="300" width="10" height="120" rx="5" fill="#eaf7f8"/>
+        <path d="M380 52v54" stroke="#d7ecee" stroke-width="7"/>
+        <path d="M322 118h116l-14 22h-88z" fill="#d7ecee"/>
+        <g fill="#7fe3ec">
+          <circle class="drop" cx="338" cy="158" r="3.4"/><circle class="drop" cx="360" cy="158" r="3" style="animation-delay:.5s"/>
+          <circle class="drop" cx="382" cy="158" r="3.6" style="animation-delay:1s"/><circle class="drop" cx="404" cy="158" r="3" style="animation-delay:1.5s"/>
+          <circle class="drop" cx="426" cy="158" r="3.4" style="animation-delay:.25s"/><circle class="drop" cx="349" cy="158" r="2.6" style="animation-delay:1.8s"/>
+          <circle class="drop" cx="393" cy="158" r="2.6" style="animation-delay:.8s"/><circle class="drop" cx="415" cy="158" r="2.6" style="animation-delay:2.1s"/>
+        </g>
+        <rect x="70" y="612" width="420" height="28" fill="#04161d"/>
+        <ellipse cx="380" cy="606" rx="70" ry="9" fill="rgba(127,227,236,.35)"/>
+        <circle cx="380" cy="624" r="8" fill="none" stroke="#7fe3ec" stroke-width="2.5"/>
+      </svg>
+    </div>
+  </div>
+  <div class="brands" aria-label="Brands we install">
+    <div class="brands-track" id="brands">
+      <span>Kohler</span><em>installed by the Crewe</em><span>Clearlite</span><em>installed by the Crewe</em><span>Newline</span><em>installed by the Crewe</em><span>Athena</span><em>installed by the Crewe</em><span>Franklins</span><em>installed by the Crewe</em><span>Showerwell</span><em>and many more</em>
+    </div>
+  </div>
+</header>
+
+<section class="statement">
+  <div class="wrap rv">
+    <p>Anyone can hang a shower door. The difference is in the preparation, the sealing, and <em>the extra ten minutes</em> that separate a good job from an excellent one.</p>
+    <div class="sig">The Shower Crewe Installations Ltd</div>
+  </div>
+</section>
+
+<section id="services">
+  <div class="wrap">
+    <div class="sec-head rv">
+      <div><p class="eyebrow"><i></i>What we do</p><h2>Installed.<br><em>Sealed. Sorted.</em></h2></div>
+      <p class="sec-note">Doors, screens, liners and repairs — for new bathrooms, renovations and the showers that are quietly leaking behind the wall.</p>
+    </div>
+    <div class="svc rv">
+      <a class="svc-row" href="#contact"><span class="svc-num">01</span><h3>Doors &amp; screens</h3><p>Framed and frameless shower doors and glass screens, measured and fitted to suit your bathroom — Kohler, Clearlite, Newline, Athena, Franklins and more.</p><span class="svc-arrow">→</span></a>
+      <a class="svc-row" href="#contact"><span class="svc-num">02</span><h3>Shower liners</h3><p>Acrylic liners installed over properly prepared walls, sealed at every corner and junction so water stays where it belongs — inside the shower.</p><span class="svc-arrow">→</span></a>
+      <a class="svc-row" href="#contact"><span class="svc-num">03</span><h3>Repairs &amp; leaks</h3><p>Leaking corners, tired seals, doors that no longer close true. We find where the water is getting in and fix it before hidden damage gets expensive.</p><span class="svc-arrow">→</span></a>
+      <a class="svc-row" href="#contact"><span class="svc-num">04</span><h3>For builders &amp; plumbers</h3><p>You’re more than capable of installing showers — you just haven’t got the time. Hand it to specialists and get a more than professional finish, on schedule.</p><span class="svc-arrow">→</span></a>
+    </div>
+  </div>
+</section>
+
+<section class="proof" id="proof">
+  <div class="wrap proof-grid">
+    <div class="proof-art rv" aria-hidden="true">
+      <svg viewBox="0 0 520 600" preserveAspectRatio="xMidYMid slice">
+        <defs><linearGradient id="g2" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#bdeef3" stop-opacity=".4"/><stop offset="1" stop-color="#fff" stop-opacity=".08"/></linearGradient></defs>
+        <g stroke="rgba(255,255,255,.15)"><path d="M0 100h520M0 200h520M0 300h520M0 400h520M0 500h520M104 0v600M208 0v600M312 0v600M416 0v600"/></g>
+        <rect x="70" y="60" width="380" height="480" fill="url(#g2)" stroke="#eaf7f8" stroke-width="4"/>
+        <path d="M70 60 L450 540 M450 60 L70 540" stroke="rgba(255,255,255,.22)" stroke-width="2"/>
+        <circle cx="260" cy="300" r="86" fill="none" stroke="#19b8c9" stroke-width="3"/>
+        <circle cx="260" cy="300" r="58" fill="none" stroke="rgba(255,255,255,.55)" stroke-width="2"/>
+        <path d="M228 300l24 24 44-48" fill="none" stroke="#7fe3ec" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+        <g fill="#7fe3ec"><circle cx="130" cy="130" r="4"/><circle cx="392" cy="168" r="3"/><circle cx="150" cy="452" r="3"/><circle cx="386" cy="438" r="4.4"/></g>
+      </svg>
+      <div class="proof-badge"><span>Every job</span><b>Personal warranty card, in your hand</b></div>
+    </div>
+    <div class="rv">
+      <p class="eyebrow" style="color:#0b7d8f"><i></i>Why the Crewe</p>
+      <h2 style="margin-bottom:34px">Specialists,<br><em>not generalists.</em></h2>
+      <ul class="proof-list">
+        <li><span class="n">i.</span><div><h3>Over 15 years on showers alone</h3><p>Installing liners, doors and screens — and protecting and cleaning glass — for manufacturers and homeowners across Auckland.</p></div></li>
+        <li><span class="n">ii.</span><div><h3>Trained staff, right attitude</h3><p>We grew slowly and deliberately, making sure we had the right people with the right training before taking on more work.</p></div></li>
+        <li><span class="n">iii.</span><div><h3>After-sales back-up</h3><p>Back-up second to none, and a personal warranty card with every job — so you know exactly who stands behind the work.</p></div></li>
+        <li><span class="n">iv.</span><div><h3>A price over the phone</h3><p>Competitive rates, and normally we can give you a price with just a phone call. No waiting days for a quote to land.</p></div></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="process" id="process">
+  <div class="wrap">
+    <div class="sec-head rv">
+      <div><p class="eyebrow"><i></i>How it works</p><h2>Measure to<br><em>watertight.</em></h2></div>
+      <p class="sec-note" style="color:#9fc6cb">Four steps, done in order, with the preparation treated as seriously as the finish.</p>
+    </div>
+    <div class="steps rv">
+      <div class="step"><div class="n">01</div><h3>Measure</h3><p>We check the space, the tray, the levels and the walls — because a shower is only as good as what it’s fitted to.</p></div>
+      <div class="step"><div class="n">02</div><h3>Supply</h3><p>Choose from the brands we install every week — Kohler, Clearlite, Newline, Athena, Franklins and others — or supply your own.</p></div>
+      <div class="step"><div class="n">03</div><h3>Install</h3><p>Doors, screens or liners fitted true and square, with the extra ten minutes of care that make the difference.</p></div>
+      <div class="step"><div class="n">04</div><h3>Seal &amp; check</h3><p>Every corner and junction sealed, the job checked over, and your personal warranty card handed over.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="who">
+  <div class="wrap">
+    <div class="sec-head rv">
+      <div><p class="eyebrow"><i></i>Who we help</p><h2>Three kinds<br><em>of customer.</em></h2></div>
+      <p class="sec-note">One standard of finish — whether it’s your own bathroom or your client’s.</p>
+    </div>
+    <div class="aud-grid rv">
+      <article class="aud"><span class="tag">01 — Homeowners</span><h3>Your bathroom, done right</h3><p>New shower, renovation or a leak you’ve been meaning to deal with. Straight advice, a price by phone, and a finish you’ll look at every morning.</p>
+        <ul><li>New doors &amp; screens</li><li>Replacement liners</li><li>Leak repairs</li></ul></article>
+      <article class="aud"><span class="tag">02 — Builders</span><h3>Off your list, on schedule</h3><p>Shower installation handed to specialists who turn up trained and equipped — so your programme doesn’t wait on the bathroom.</p>
+        <ul><li>New builds &amp; renos</li><li>Manufacturer installs</li><li>Reliable scheduling</li></ul></article>
+      <article class="aud"><span class="tag">03 — Plumbers</span><h3>You fit the tray, we finish</h3><p>You install the tray to spec and level; we take it from there — liners, doors and screens sealed and checked.</p>
+        <ul><li>Tray-to-finish handover</li><li>Renovation work</li><li>After-sales back-up</li></ul></article>
+    </div>
+  </div>
+</section>
+
+<section class="leak">
+  <div class="wrap leak-grid">
+    <div class="rv">
+      <p class="eyebrow"><i></i>The quiet problem</p>
+      <h2>A small leak<br><em>is never small.</em></h2>
+      <p>We see it daily: poor workmanship lets water into the corners of a shower, and while it barely shows on the outside, <strong>damage builds behind the liner</strong> — slowly, then expensively. The longer it’s left, the more it costs.</p>
+      <p>If your shower leaks, drips through a corner, or the sealant has given up, get it looked at now — not after the framing has had a season of it.</p>
+      <div style="margin-top:34px"><a class="btn btn-solid" href="tel:+64275685905">Call Les about a leak →</a></div>
+    </div>
+    <div class="tips rv">
+      <h3>Before we install — preparation tips</h3>
+      <ul>
+        <li><b>1.</b><span>Have your plumber install the tray to the manufacturer’s specifications — and make sure it’s level.</span></li>
+        <li><b>2.</b><span>Gib should sit on top of the tray lip, flush with the upstand, waste in the correct place.</span></li>
+        <li><b>3.</b><span>No sealer or paint on walls where the liner is going.</span></li>
+        <li><b>4.</b><span>If walls are plastered, let the plaster dry completely before installation.</span></li>
+        <li><b>5.</b><span>The more care taken in preparation, the better the finish.</span></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="area">
+  <div class="wrap rv">
+    <p class="eyebrow" style="color:#0b7d8f"><i></i>Service area — based in Browns Bay, North Shore</p>
+    <div class="area-line"><span class="place">Bombay</span><span class="track" aria-hidden="true"></span><span class="place"><em>to</em> Waiwera</span></div>
+    <p>From Bombay in the south to Waiwera in the north, and everywhere across Auckland in between. If you’re not sure whether we cover your suburb, one phone call settles it.</p>
+  </div>
+</section>
+
+<section class="contact" id="contact">
+  <div class="wrap contact-grid">
+    <div class="rv">
+      <p class="eyebrow" style="color:#0b7d8f"><i></i>Talk to Les</p>
+      <p class="contact-big" style="margin-top:20px">Get a price<br><em>by phone.</em></p>
+      <div class="contact-rows">
+        <a href="tel:+64275685905"><small>Mobile — Les</small><b>0275 685 905</b></a>
+        <a href="tel:+6494796379"><small>Phone</small><b>09 479 6379</b></a>
+        <a href="mailto:les@showercrewe.co.nz"><small>Email</small><b>les@showercrewe.co.nz</b></a>
+        <a href="#contact"><small>Based</small><b>Browns Bay, North Shore</b></a>
+      </div>
+    </div>
+    <form id="enquiry" class="rv" novalidate>
+      <h3>Request a call-back</h3>
+      <p>Tell us about the job and we’ll come back with advice and, normally, a price.</p>
+      <div class="f2">
+        <div class="field"><label for="f-name">Your name</label><input id="f-name" name="name" autocomplete="name" required placeholder="Jane Smith"></div>
+        <div class="field"><label for="f-phone">Phone</label><input id="f-phone" name="phone" type="tel" autocomplete="tel" required placeholder="021 000 0000"></div>
+      </div>
+      <div class="f2">
+        <div class="field"><label for="f-suburb">Suburb</label><input id="f-suburb" name="suburb" placeholder="Browns Bay"></div>
+        <div class="field"><label for="f-job">Job type</label>
+          <select id="f-job" name="job">
+            <option>New shower door / screen</option><option>Shower liner</option>
+            <option>Repair / leaking shower</option><option>Builder / plumber install</option><option>Something else</option>
+          </select></div>
+      </div>
+      <div class="field"><label for="f-msg">About the job</label><textarea id="f-msg" name="message" rows="4" placeholder="Brand and size if you know them, timing, anything leaking…"></textarea></div>
+      <button class="submit" type="submit">Send enquiry →</button>
+      <p class="form-note">Opens your email app addressed to les@showercrewe.co.nz — or just call Les on 0275 685 905.</p>
+    </form>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <a class="logo" href="#top"><svg class="logo-mark" viewBox="0 0 48 48" aria-hidden="true"><rect x="4" y="4" width="40" height="40" fill="none" stroke="currentColor" stroke-width="3"/><path d="M4 24h40M24 4v40" stroke="#19b8c9" stroke-width="3"/><circle cx="24" cy="24" r="4" fill="#19b8c9"/></svg><span><b>Shower Crewe</b><span>Installations · Auckland</span></span></a>
+        <p>The Shower Crewe Installations Ltd — shower doors, screens, liners and repairs, installed by specialists from Bombay to Waiwera.</p>
+      </div>
+      <div><h4>Services</h4><ul>
+        <li><a href="#services">Doors &amp; screens</a></li><li><a href="#services">Shower liners</a></li>
+        <li><a href="#services">Repairs &amp; leaks</a></li><li><a href="#who">Builders &amp; plumbers</a></li></ul></div>
+      <div><h4>Contact</h4><ul>
+        <li><a href="tel:+64275685905">Les · 0275 685 905</a></li>
+        <li><a href="tel:+6494796379">09 479 6379</a></li>
+        <li><a href="mailto:les@showercrewe.co.nz">les@showercrewe.co.nz</a></li>
+        <li><a href="#contact">Browns Bay, North Shore</a></li></ul></div>
+    </div>
+    <div class="foot-word" aria-hidden="true">Shower Crewe</div>
+    <div class="foot-base"><span>© The Shower Crewe Installations Ltd</span><span>Bombay → Waiwera · Auckland</span></div>
+  </div>
+</footer>
+
+<script>
+var nav=document.getElementById('nav');
+function onScroll(){nav.classList.toggle('scrolled',window.scrollY>window.innerHeight*.72)}
+addEventListener('scroll',onScroll,{passive:true});onScroll();
+
+var track=document.getElementById('brands');track.innerHTML+=track.innerHTML;
+
+var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.12});
+document.querySelectorAll('.rv').forEach(function(el){io.observe(el)});
+
+document.getElementById('enquiry').addEventListener('submit',function(ev){
+  ev.preventDefault();
+  var v=function(id){return document.getElementById(id).value.trim()};
+  var name=v('f-name'),phone=v('f-phone');
+  if(!name||!phone){alert('Please add your name and phone number so Les can call you back.');return}
+  var subject='Shower enquiry — '+v('f-job')+(v('f-suburb')?' ('+v('f-suburb')+')':'');
+  var body='Kia ora Les,\n\n'+(v('f-msg')||'I would like a price for shower work.')+
+    '\n\nJob type: '+v('f-job')+'\nSuburb: '+(v('f-suburb')||'—')+
+    '\nName: '+name+'\nPhone: '+phone+'\n';
+  location.href='mailto:les@showercrewe.co.nz?subject='+encodeURIComponent(subject)+'&body='+encodeURIComponent(body);
+});
+</script>
+</body>
+</html>
